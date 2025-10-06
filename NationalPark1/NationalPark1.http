@@ -1,0 +1,6 @@
+@NationalPark1_HostAddress = http://localhost:5167
+
+GET {{NationalPark1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
